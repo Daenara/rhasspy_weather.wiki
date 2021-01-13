@@ -11,13 +11,13 @@ Here are the basic sections with explanations:
 [General]
 api=openweathermap
 parser=rhasspy_intent
-output=console, log
+output=console log
 output_template=rhasspy.json
 units=metric
 timezone=Europe/Berlin
 locale=english
 ```
-Here the weather api can be set, the parser for the input and the output settings. 'output' can take one or more different output modules (found in rhasspy_weather.output) that the output of questions is sent to, 'output_template' sets the content of the output. Templates can be found in rhasspy_weather.output_templates. Other settings here are the timezone (valid timezones found [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)), the units used and the locale which sets the language of both input and output. In theory all values of
+Here the weather api can be set, the parser for the input and the output settings. 'output' can take one or more different output modules (found in rhasspy_weather.output and separated by space) that the output of questions is sent to, 'output_template' sets the content of the output. Templates can be found in rhasspy_weather.output_templates. Other settings here are the timezone (valid timezones found [here](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)), the units used and the locale which sets the language of both input and output. In theory all values of
 ```
 [Weather]
 temp_warm=20
