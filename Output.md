@@ -9,7 +9,7 @@ Table of Contents:
 * [add your own](#add-your-own)
 
 ## console
-Console output is pretty simple. It just dumps the results to the console.
+Console output is pretty simple. It just dumps the results to the console. This is useful for a custom command script set up in rhasspy for example.
 
 ## log
 Log output is pretty simple, it just dumps the results into the log.
@@ -46,6 +46,8 @@ Template:
 def output_response(output):
     # here goes the logic what to do with the output
     # output is a filled in string template
+    # if you return a value here and your custom output is the last one in the config
+    # your return value will be passed upwards to the script running rhasspy_weather
 
 
 def parse_config(config):
