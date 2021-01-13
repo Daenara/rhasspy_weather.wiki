@@ -5,6 +5,7 @@ Table of Contents:
 * [log](#log)
 * [mqtt](#mqtt)
 * [rhasspy_tts](#rhasspy_tts)
+* [return](#return)
 * [add your own](#add-your-own)
 
 ## console
@@ -32,6 +33,9 @@ This option sends the result as a sentence to the configured rhasspy_instance to
 [rhasspy]
 address=
 ```
+
+## return
+The return output passes the answering sentence as a return value to the script that ran rhasspy_weather. It needs to be the last output in the config file to work.
 
 ## add your own
 To add your own output simply create a python file in the output package, paste the following template into it, fill out the template and add the file name (without the .py) to the output option in the config file.
