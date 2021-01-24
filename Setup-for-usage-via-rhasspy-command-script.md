@@ -1,5 +1,3 @@
-# Setup for usage via rhasspy command script
-
 First, you need to setup a command script for rhasspy as described [here](https://rhasspy.readthedocs.io/en/latest/intent-handling/#command). I have an example of how this can look [here](https://github.com/Daenara/rhasspy_weather/blob/main/examples/custom_commands.py).
 
 Next, you need to clone and install rhasspy_weather in a way that rhasspy itself can use it. I use docker, so I added the folder I cloned rhasspy_weather into as a volume and then used docker exec to open a shell inside my container and did the setup. This has to be repeated after every update of the docker. If rhasspy is installed in a venv, then you have to install rhasspy_weather inside the venv. 
