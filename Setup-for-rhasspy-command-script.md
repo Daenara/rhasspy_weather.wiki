@@ -16,3 +16,5 @@ Since the command script needs rhasspy_weather to be accessible by rhasspy, you 
 If you want to go with regular slot files instead, just execute `generate_slots.py` without -x and copy the resulting files into the a new folder called `rhasspy_weather` inside the slots folder of your profile.
 
 Now that the slots are set up, you need to set up the sentences. I have examples for German and English [here](https://github.com/Daenara/rhasspy_weather/tree/main/examples). If you want to use the example sentences, either copy the content of the file via web gui or copy the file into a folder called `intents` in your rhasspy profile. 
+
+You now should be ready to hit the train button and start to use rhasspy_weather.
