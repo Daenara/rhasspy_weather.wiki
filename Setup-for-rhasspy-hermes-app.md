@@ -15,7 +15,7 @@ Make sure to replace PATH_TO_RHASSPY_WEATHER_CONFIG with the path of the config 
 
 Now it should complain about not finding rhasspy_weather, to fix that, clone and install rhasspy_weather so that rhasspy-hermes-app can find it. This means that you need to install it inside the docker container or the venv if you run your rhasspy-hermes-app in one of those. 
 
-Next up you need a working config file for rhasspy_weather. Information about how to create a config fitting for your setup can be found [here](https://github.com/Daenara/rhasspy_weather/wiki/Config-File). For working with rhasspy-hermes-app you need to select `nlu-intent` as parser and `return` as output.
+Next up you need a working config file for rhasspy_weather. Information about how to create a config fitting for your setup can be found [here](https://github.com/Daenara/rhasspy_weather/wiki/Config-File). For working with rhasspy-hermes-app you need to select `nlu_intent` as parser and `return` as output.
 
 After that you need to add the sentences and the slots for rhasspy_weather to your rhasspy profile. 
 
